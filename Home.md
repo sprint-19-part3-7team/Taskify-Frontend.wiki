@@ -5,3 +5,5 @@
 - [정우연](https://github.com/jung518)
 - [현유진](https://github.com/yujin-fe)
 - [홍종인](https://github.com/hjiasdq)
+
+# 😎 협업 방식
