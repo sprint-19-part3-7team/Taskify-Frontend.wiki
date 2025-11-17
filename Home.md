@@ -7,3 +7,4 @@
 - [홍종인](https://github.com/hjiasdq)
 
 # 😎 협업 방식
+### [1️⃣ 팀 규칙](https://github.com/sprint-19-part3-7team/Taskify-Frontend/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99)
