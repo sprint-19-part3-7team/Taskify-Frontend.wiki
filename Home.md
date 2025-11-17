@@ -8,3 +8,7 @@
 
 # 😎 협업 방식
 ### [1️⃣ 팀 규칙](https://github.com/sprint-19-part3-7team/Taskify-Frontend/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99)
+### [2️⃣ 브랜치...(작성중)]
+### [3️⃣ 개발 환경 설정]
+- VSCode 스니펫 사용 방법
+- VSCode 확장 프로그램
